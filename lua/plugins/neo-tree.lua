@@ -3,7 +3,7 @@ vim.cmd([[ let g:neo_tree_remove_legacy_commands = 1 ]])
 return {
   "nvim-neo-tree/neo-tree.nvim",
   cmd = "Neotree",
-  branch = "v2.x",
+  branch = "v3.x",
   keys = {
     {
       "<leader>tr",
@@ -21,6 +21,7 @@ return {
   dependencies = {
     -- "nvim-lua/plenary.nvim",
     "nvim-tree/nvim-web-devicons",
+    "nvim-lua/plenary.nvim",
     "MunifTanjim/nui.nvim",
     {
       's1n7ax/nvim-window-picker',
@@ -41,7 +42,7 @@ return {
       },
     },
   },
-  config = {
+  opts = {
     close_if_last_window = false,
     popup_border_style = "rounded",
     enable_git_status = true,
